@@ -1,2 +1,2 @@
 # YoutubeDowloader
-YT downloader for windows written in pyton.
+YT downloader for windows written in python.
